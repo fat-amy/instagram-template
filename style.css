@@ -1,0 +1,159 @@
+:root{
+--bg: #fff6fb;
+--accent: #ff7aa6;
+--accent-2: #ffd6ec;
+--muted: #6b516b;
+--card-shadow: 0 12px 30px rgba(255, 120, 170, 0.16);
+--radius: 18px;
+}
+
+/* Page center & background */
+html,body{
+height: 100%;
+margin: 0;
+font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+background: linear-gradient(180deg, #fff2f9 0%, #fffaf7 100%);
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 20px;
+}
+
+/* Story card (mobile story ratio) */
+.story{
+width: 360px; /* preview width (change for export) */
+height: 640px; /* preview height (change for export) */
+background: linear-gradient(180deg, #fff, #fff7fb);
+border-radius: 28px;
+box-shadow: var(--card-shadow);
+overflow: hidden;
+position: relative;
+padding: 18px;
+box-sizing: border-box;
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+/* Topbar */
+.topbar{
+display: flex;
+align-items: center;
+gap: 12px;
+}
+.avatar{
+width: 46px;
+height: 46px;
+border-radius: 50%;
+object-fit: cover;
+border: 3px solid var(--accent-2);
+box-shadow: 0 6px 18px rgba(255,122,150,0.12);
+}
+.user{
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+.username{
+font-weight: 600;
+color: var(--accent);
+font-size: 15px;
+}
+.time{
+font-size: 12px;
+color: #a27b9a;
+}
+.dots{
+margin-left: auto;
+color: #c9a7c5;
+font-size: 20px;
+}
+
+/* Prompt card */
+.prompt-card{
+background: linear-gradient(90deg, rgba(255,218,236,0.6), rgba(255,246,250,0.6));
+border-radius: 14px;
+padding: 14px;
+text-align: left;
+border: 1px solid rgba(255,180,210,0.35);
+}
+.prompt-title{
+margin: 0;
+color: #8d3e6d;
+font-size: 16px;
+line-height: 1.15;
+font-weight: 700;
+}
+.prompt-sub{
+margin: 6px 0 0 0;
+font-size: 13px;
+color: #7a5b74;
+}
+
+/* Photo area */
+.photo-frame{
+flex: 1;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 14px;
+overflow: hidden;
+background: #ffeef7;
+padding: 6px;
+margin-top: 4px;
+}
+.photo{
+width: 100%;
+height: 100%;
+object-fit: cover;
+border-radius: 10px;
+display: block;
+}
+
+/* Add Yours sticker (floating bottom) */
+.add-sticker{
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+bottom: 26px;
+width: 84%;
+background: linear-gradient(90deg, #fff, rgba(255,255,255,0.9));
+border-radius: 14px;
+padding: 10px 12px;
+box-shadow: 0 8px 24px rgba(255,100,150,0.12);
+display: flex;
+align-items: center;
+gap: 10px;
+border: 1px solid rgba(255,120,160,0.12);
+}
+
+/* left icon area */
+.add-sticker .sticker-left{
+width: 36px;
+height: 36px;
+background: linear-gradient(135deg, #fff0f4, #fff6f9);
+border-radius: 10px;
+display:flex;
+align-items:center;
+justify-content:center;
+border: 1px solid rgba(255,120,160,0.12);
+}
+
+/* main sticker text */
+.sticker-text{
+font-weight: 700;
+color: var(--accent);
+font-size: 15px;
+}
+
+/* small caption */
+.sticker-sub{
+margin-left: auto;
+font-size: 12px;
+color: #b07aa0;
+}
+
+/* responsive note for wider screens */
+@media (min-width:900px){
+.story{ transform: scale(1.1); }
+}
